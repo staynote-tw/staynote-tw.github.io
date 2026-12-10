@@ -111,6 +111,8 @@
     return svg;
   }
 
+  const CITY_TRIP_IDS = { tokyo: "228", osaka: "219", taiwan: "617" };
+
   function buildTripAffiliateUrl(hotel) {
     const aff = data.config.tripAffiliate || {};
     const prefix = aff.ouidPrefix || "tripnote";
@@ -119,9 +121,10 @@
     const subTag = `${prefix}_${safeSrc}_${safeHotel}`.slice(0, 64);
 
     const rawUrl = (hotel.tripUrl || "").trim();
+    const cityIdParam = CITY_TRIP_IDS[state.cityId] || "228";
     const baseUrl = rawUrl
       ? rawUrl
-      : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(hotel.searchKeyword || hotel.enName || hotel.name)}`;
+      : `https://tw.trip.com/hotels/list?city=${cityIdParam}&keyword=${encodeURIComponent(hotel.searchKeyword || hotel.enName || hotel.name)}`;
 
     try {
       const url = new URL(baseUrl);
@@ -138,6 +141,12 @@
       }
       if (!url.searchParams.get("trip_sub1")) {
         url.searchParams.set("trip_sub1", subTag);
+      }
+      if (!keysLower.has("locale")) {
+        url.searchParams.set("locale", "zh-TW");
+      }
+      if (!keysLower.has("curr")) {
+        url.searchParams.set("curr", "TWD");
       }
       return url.toString();
     } catch (_err) {
