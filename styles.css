@@ -612,6 +612,11 @@ a {
   background-color: var(--cta-hover);
 }
 
+.hotel-cta.is-loading {
+  opacity: 0.85;
+  cursor: progress;
+}
+
 /* Empty State */
 .empty-state {
   background-color: var(--surface-card);

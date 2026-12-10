@@ -434,8 +434,18 @@
     cta.rel = "noopener sponsored";
 
     const ctaLabel = document.createElement("span");
+    ctaLabel.className = "hotel-cta__label";
+    ctaLabel.dataset.defaultLabel = "去 Trip.com 查即時房價";
     ctaLabel.textContent = "去 Trip.com 查即時房價";
     cta.appendChild(ctaLabel);
+    cta.addEventListener("click", (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) {
+        return;
+      }
+      cta.classList.add("is-loading");
+      ctaLabel.textContent = "正在前往 Trip.com 查即時房價…";
+      showToast("正在前往 Trip.com，約需 1–3 秒載入…");
+    });
     cta.appendChild(
       createSvgIcon(
         [
@@ -545,6 +555,19 @@
       state.searchQuery = "";
       els.searchInput.value = "";
       renderAll();
+    });
+
+    window.addEventListener("pageshow", () => {
+      document.querySelectorAll(".hotel-cta.is-loading").forEach((btn) => {
+        btn.classList.remove("is-loading");
+        const lbl = btn.querySelector(".hotel-cta__label");
+        if (lbl && lbl.dataset.defaultLabel) {
+          lbl.textContent = lbl.dataset.defaultLabel;
+        }
+      });
+      if (els.toast) {
+        els.toast.setAttribute("data-visible", "false");
+      }
     });
   }
 

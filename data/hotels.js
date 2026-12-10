@@ -14,7 +14,7 @@ window.TRIP_NOTE_DATA = {
     siteTitle: "旅人住宿避雷筆記",
     subtitle:
       "不接業配、不放修圖照，只整理自由行反覆驗證過的「車站好走、推大行李不崩潰、踩雷點先講清楚」住宿清單。",
-    version: "v1.2.4 | 2026-12-10",
+    version: "v1.2.5 | 2026-12-10",
     threadsHandle: "@staynote.tw",
     tripAffiliate: {
       // Trip.com 聯盟後台編號（已綁定）
