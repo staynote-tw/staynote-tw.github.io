@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>旅人住宿避雷筆記｜東京・大阪・台灣自由行選房實測清單</title>
+  <title>旅人住宿避雷筆記｜東京・大阪・台灣實住選房</title>
   <meta
     name="description"
-    content="不接業配的自由行住宿避雷筆記：先講缺點與踩雷點，幫你挑東京、大阪、台灣演唱會與親子不崩潰飯店。"
+    content="自己整理的東京・大阪・台灣演唱會住宿筆記，優缺點直講、不接業配。"
   >
   <meta property="og:type" content="website">
   <meta property="og:title" content="旅人住宿避雷筆記｜東京・大阪・台灣選房清單">
   <meta
     property="og:description"
-    content="把脆上大家最常問的東京上野/淺草/新宿、大阪難波/梅田、台灣演唱會與泡湯住宿整理成一頁避雷清單。"
+    content="東京上野淺草新宿、大阪難波梅田、台北大巨蛋與高雄世運演唱會住宿實測避雷筆記。"
   >
   <link
     rel="icon"
@@ -34,7 +34,7 @@
   <aside id="admin-banner" class="admin-banner" hidden aria-label="站主分潤檢查工具">
     <div class="container admin-banner__inner">
       <div class="admin-banner__header">
-        <span class="admin-badge">站主檢查模式 (?admin=1)</span>
+        <span class="admin-badge">站主模式 (?admin=1)</span>
         <p id="admin-status-text" class="admin-status"></p>
       </div>
       <div class="admin-builder">
@@ -48,11 +48,11 @@
           class="admin-input"
           type="text"
           value="threads_post_01"
-          placeholder="輸入貼文來源代號，例如 threads_tokyo_ueno01"
+          placeholder="貼文來源代號，例如 threads_tokyo_01"
           aria-label="輸入貼文來源代號"
         >
         <button id="admin-copy-btn" class="admin-copy-btn" type="button">
-          複製追蹤短連結
+          複製追蹤連結
         </button>
       </div>
       <p id="admin-preview-url" class="admin-preview-url"></p>
@@ -60,98 +60,92 @@
   </aside>
 
   <header class="site-header">
-    <div class="container">
-      <div class="header-kicker">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 20h9" />
-          <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
-        </svg>
-        <span>個人自由行選房實測筆記</span>
+    <div class="container header-row">
+      <div class="header-main">
+        <h1 id="site-title" class="site-title">
+          <a id="site-title-link" class="site-title-link" href="./">旅人住宿避雷筆記</a>
+        </h1>
+        <p id="site-subtitle" class="site-subtitle">
+          自己整理的東京・大阪・演唱會住宿筆記，優缺點直講、不接業配。
+        </p>
       </div>
-      <h1 id="site-title" class="site-title">
-        <a id="site-title-link" class="site-title-link" href="./">旅人住宿避雷筆記</a>
-      </h1>
-      <p id="site-subtitle" class="site-subtitle">
-        不接業配、不放修圖照，只整理自由行反覆驗證過的「車站好走、推大行李不崩潰、踩雷點先講清楚」住宿清單。
-      </p>
-      <div class="header-actions">
-        <button id="open-guide-btn" class="btn btn-secondary" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 16v-4" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8h.01" />
-          </svg>
-          <span>30 秒挑房避雷心法</span>
-        </button>
-        <button id="share-list-btn" class="btn btn-ghost" type="button">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
-          </svg>
-          <span>複製本頁清單連結</span>
-        </button>
+      <div class="header-links">
+        <button id="open-guide-btn" class="text-action" type="button">挑房心法</button>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <button id="share-list-btn" class="text-action" type="button">分享這頁</button>
       </div>
     </div>
   </header>
 
-  <nav class="controls-bar" aria-label="目的地與條件篩選">
-    <div class="container controls-stack">
-      <div class="city-tabs-row">
+  <nav class="controls-bar" aria-label="城市切換與搜尋">
+    <div class="container">
+      <div class="controls-top-row">
         <div id="city-tabs" class="city-tabs" role="tablist" aria-label="選擇目的地"></div>
+        <button
+          id="toggle-search-btn"
+          class="search-toggle-btn"
+          type="button"
+          aria-label="開啟搜尋"
+          aria-expanded="false"
+          aria-controls="search-drawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.3-4.3" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="search-drawer" class="search-drawer" hidden>
         <div class="search-wrap">
           <svg class="search-wrap__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="11" cy="11" r="8" />
             <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.3-4.3" />
           </svg>
-          <label class="sr-only" for="search-input">搜尋飯店或關鍵字</label>
+          <label class="sr-only" for="search-input">搜尋飯店、車站或關鍵字</label>
           <input
             id="search-input"
             class="search-input"
             type="search"
-            placeholder="搜飯店、車站、親子、行李..."
+            placeholder="搜飯店、車站、大巨蛋、雙床..."
             autocomplete="off"
           >
         </div>
+        <button id="close-search-btn" class="search-cancel-btn" type="button">取消</button>
       </div>
-      <div id="filter-chips" class="filter-chips" role="group" aria-label="需求標籤篩選"></div>
     </div>
   </nav>
 
   <main class="container main-content">
-    <section class="city-brief" aria-live="polite">
-      <div class="city-brief__top">
-        <h2 id="city-heading" class="city-brief__title"></h2>
-        <span id="result-count" class="city-brief__count"></span>
-      </div>
-      <p id="city-tagline" class="city-brief__tagline"></p>
-      <p id="city-note" class="city-brief__note"></p>
-    </section>
+    <div class="filter-strip">
+      <div id="filter-chips" class="filter-chips" role="group" aria-label="條件篩選"></div>
+      <span id="result-count" class="result-count" aria-live="polite"></span>
+    </div>
 
-    <section id="hotel-grid" class="hotel-grid" aria-label="推薦住宿清單"></section>
+    <section id="hotel-grid" class="hotel-grid" aria-label="住宿筆記列表"></section>
 
     <section id="empty-state" class="empty-state" hidden>
-      <h3 class="empty-state__title">這組條件暫時沒有符合的住宿</h3>
-      <p class="empty-state__desc">可以試著清除關鍵字或切換「全部」標籤，看看這個城市的其他筆記。</p>
-      <button id="reset-filter-btn" class="btn btn-secondary" type="button">重設篩選條件</button>
+      <p class="empty-state__title">找不到符合這組條件的住宿</p>
+      <button id="reset-filter-btn" class="btn-reset" type="button">看全部筆記</button>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-disclosure">
-        <strong>透明揭露：</strong>本筆記整理的訂房傳送門部分為 Trip.com 聯盟合作連結。透過連結查詢或訂房<strong>不會增加你的房價</strong>，完成入住後平台會撥給站主微薄分潤，用來維持無業配攻略更新。各飯店房價隨淡旺季浮動，請以連結跳轉後的即時報價為準。
+        部分連結為 Trip.com 聯盟合作連結，不影響你的房價，平台會撥微薄分潤支持筆記整理；房價依淡旺季浮動，以點開即時報價為準。
       </p>
       <div class="footer-meta">
         <span id="footer-handle">Threads 交流：@staynote.tw</span>
-        <span id="version-stamp" class="version-stamp">v1.2.5 | 2026-12-10</span>
+        <span id="version-stamp" class="version-stamp">v2.0.0 | 2026-12-10</span>
       </div>
     </div>
   </footer>
 
-  <!-- 原生 <dialog>：30 秒挑房避雷心法 -->
+  <!-- 原生 <dialog>：挑房心法 -->
   <dialog id="guide-dialog" class="guide-dialog" aria-labelledby="dialog-title">
     <div class="dialog-header">
-      <h2 id="dialog-title" class="dialog-title">30 秒挑房避雷心法</h2>
+      <h2 id="dialog-title" class="dialog-title">挑房心法</h2>
       <button id="close-guide-btn" class="dialog-close" type="button" aria-label="關閉視窗">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18" />
@@ -170,4 +164,3 @@
   <script src="app.js"></script>
 </body>
 </html>
-
