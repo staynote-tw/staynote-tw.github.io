@@ -8,11 +8,11 @@ window.TRIP_NOTE_DATA = {
   config: {
     siteTitle: "旅人住宿避雷筆記",
     subtitle: "自己整理的東京・大阪・演唱會住宿筆記，優缺點直講、不接業配。",
-    version: "v2.0.0 | 2026-12-10",
+    version: "v2.0.1 | 2026-12-10",
     threadsHandle: "@staynote.tw",
     tripAffiliate: {
       allianceId: "11233174",
-      defaultSid: "335082392",
+      defaultSid: "338146593",
       ouidPrefix: "tripnote",
     },
   },
@@ -209,7 +209,7 @@ window.TRIP_NOTE_DATA = {
           warn: "老牌建築雖有整修，部分公共空間與衛浴仍偏傳統；演唱會日最快滿房也最會漲。",
           tags: ["台北大巨蛋", "親子渡假"],
           searchKeyword: "United Hotel Taipei",
-          tripUrl: "https://tw.trip.com/hotels/taipei-hotel-detail-700965/united-hotel/?Allianceid=11233174&SID=335082392&trip_sub1=&trip_sub3=D22024284",
+          tripUrl: "https://tw.trip.com/hotels/taipei-hotel-detail-700965/united-hotel/",
         },
         {
           id: "tw-taipei-eslite",
