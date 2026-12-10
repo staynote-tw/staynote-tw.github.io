@@ -28,7 +28,7 @@
     adminSrcInput: document.getElementById("admin-src-input"),
     adminCopyBtn: document.getElementById("admin-copy-btn"),
     adminPreviewUrl: document.getElementById("admin-preview-url"),
-    siteTitle: document.getElementById("site-title"),
+    siteTitleLink: document.getElementById("site-title-link"),
     siteSubtitle: document.getElementById("site-subtitle"),
     footerHandle: document.getElementById("footer-handle"),
     versionStamp: document.getElementById("version-stamp"),
@@ -158,13 +158,17 @@
     return data.cities.find((c) => c.id === state.cityId) || data.cities[0];
   }
 
-  function syncUrlQuery() {
-    if (!window.history || !window.history.replaceState) return;
+  function syncUrlQuery(usePush = true) {
+    if (!window.history) return;
     const nextParams = new URLSearchParams(window.location.search);
     nextParams.set("city", state.cityId);
     const queryStr = nextParams.toString();
     const nextUrl = `${window.location.pathname}${queryStr ? "?" + queryStr : ""}`;
-    window.history.replaceState(null, "", nextUrl);
+    if (usePush && typeof window.history.pushState === "function") {
+      window.history.pushState({ cityId: state.cityId }, "", nextUrl);
+    } else if (typeof window.history.replaceState === "function") {
+      window.history.replaceState({ cityId: state.cityId }, "", nextUrl);
+    }
   }
 
   function buildShareUrl(cityId, srcTag) {
@@ -179,7 +183,7 @@
   }
 
   function renderHeaderAndFooter() {
-    if (els.siteTitle) els.siteTitle.textContent = data.config.siteTitle;
+    if (els.siteTitleLink) els.siteTitleLink.textContent = data.config.siteTitle;
     if (els.siteSubtitle) els.siteSubtitle.textContent = data.config.subtitle;
     if (els.footerHandle) {
       els.footerHandle.textContent = `Threads 交流：${data.config.threadsHandle}`;
@@ -427,8 +431,7 @@
     const cta = document.createElement("a");
     cta.className = "btn hotel-cta";
     cta.href = buildTripAffiliateUrl(hotel);
-    cta.target = "_blank";
-    cta.rel = "noopener noreferrer sponsored";
+    cta.rel = "noopener sponsored";
 
     const ctaLabel = document.createElement("span");
     ctaLabel.textContent = "去 Trip.com 查即時房價";
@@ -516,6 +519,32 @@
       copyText(shareUrl)
         .then(() => showToast(`已複製「${getActiveCity().name}」清單連結`))
         .catch(() => showToast("複製失敗，請直接複製瀏覽器網址列"));
+    });
+
+    if (els.siteTitleLink) {
+      els.siteTitleLink.addEventListener("click", (e) => {
+        e.preventDefault();
+        const homeCityId = data.cities[0].id;
+        state.cityId = homeCityId;
+        state.filterTag = "全部";
+        state.searchQuery = "";
+        els.searchInput.value = "";
+        syncUrlQuery(true);
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+
+    window.addEventListener("popstate", () => {
+      const nextParams = new URLSearchParams(window.location.search);
+      const nextCity = (nextParams.get("city") || "").toLowerCase();
+      state.cityId = data.cities.some((c) => c.id === nextCity)
+        ? nextCity
+        : data.cities[0].id;
+      state.filterTag = "全部";
+      state.searchQuery = "";
+      els.searchInput.value = "";
+      renderAll();
     });
   }
 

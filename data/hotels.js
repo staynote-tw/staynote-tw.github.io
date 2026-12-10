@@ -14,7 +14,7 @@ window.TRIP_NOTE_DATA = {
     siteTitle: "旅人住宿避雷筆記",
     subtitle:
       "不接業配、不放修圖照，只整理自由行反覆驗證過的「車站好走、推大行李不崩潰、踩雷點先講清楚」住宿清單。",
-    version: "v1.2.3 | 2026-12-10",
+    version: "v1.2.4 | 2026-12-10",
     threadsHandle: "@staynote.tw",
     tripAffiliate: {
       // Trip.com 聯盟後台編號（已綁定）
@@ -57,7 +57,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$4,800–8,200 / 晚（淡旺季與賞櫻期浮動）",
           tags: ["機場直達", "親子友善", "商圈好逛"],
           searchKeyword: "Mitsui Garden Hotel Ueno Tokyo",
-          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-693895/mitsui-garden-hotel-ueno-tokyo/",
+          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-688243/mitsui-garden-hotel-ueno/",
         },
         {
           id: "tokyo-asakusa-tobu",
@@ -80,7 +80,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：一般房約 NT$4,900–6,200 / 晚；轉角雙床房 B 約 NT$5,800–8,800 / 晚（旺季可能破萬）",
           tags: ["機場直達", "大行李好攤", "親子友善"],
           searchKeyword: "Asakusa Tobu Hotel Tokyo",
-          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-56177114/asakusa-tobu-hotel/",
+          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-57099041/asakusa-tobu-hotel/",
         },
         {
           id: "tokyo-shinjuku-gracery",
@@ -100,7 +100,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$5,200–9,000 / 晚（淡旺季浮動）",
           tags: ["商圈好逛", "大行李好攤"],
           searchKeyword: "Hotel Gracery Shinjuku Tokyo",
-          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-938883/hotel-gracery-shinjuku/",
+          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-1841600/hotel-gracery-shinjuku-tokyo/",
         },
         {
           id: "tokyo-yaesu-karaksa",
@@ -122,7 +122,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：淡季平日約 NT$5,400–7,000 / 晚，週末與旺季約 NT$7,000–9,500+（浮動）",
           tags: ["親子友善", "大行李好攤", "機場直達"],
           searchKeyword: "karaksa hotel TOKYO STATION",
-          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-32532420/karaksa-hotel-tokyo-station/",
+          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-23747912/karaksa-hotel-tokyo-station/",
         },
         {
           id: "tokyo-vessel-ueno-iriya",
@@ -145,7 +145,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：雙床房淡季約 NT$2,400–3,800 / 晚，週末與旺季約 NT$3,800–5,000+（浮動）",
           tags: ["高CP值", "大行李好攤", "親子友善"],
           searchKeyword: "VESSEL INN UENO IRIYA EKIMAE Tokyo",
-          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-56184061/vessel-inn-ueno-iriya-station/",
+          tripUrl: "https://tw.trip.com/hotels/tokyo-hotel-detail-1500952/vessel-inn-ueno-iriya-staion/",
         },
       ],
     },
@@ -182,7 +182,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$3,600–6,400 / 晚（淡旺季浮動）",
           tags: ["機場直達", "購物美食", "親子友善"],
           searchKeyword: "Hotel Gracery Osaka Namba",
-          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-692238/hotel-gracery-osaka-namba/",
+          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-29903490/hotel-gracery-osaka-namba/",
         },
         {
           id: "osaka-namba-oriental",
@@ -202,7 +202,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$4,200–7,200 / 晚（淡旺季浮動）",
           tags: ["機場直達", "購物美食", "親子友善", "大行李好攤"],
           searchKeyword: "Namba Oriental Hotel Osaka",
-          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-691680/namba-oriental-hotel/",
+          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-993356/namba-oriental-hotel/",
         },
         {
           id: "osaka-granvia",
@@ -222,7 +222,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$4,600–8,200 / 晚（淡旺季浮動）",
           tags: ["親子友善", "購物美食", "機場直達"],
           searchKeyword: "Hotel Granvia Osaka",
-          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-690230/hotel-granvia-osaka/",
+          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-480887/hotel-granvia-osaka/",
         },
         {
           id: "osaka-park-front-usj",
@@ -242,7 +242,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$5,200–11,000 / 晚（依入園淡旺季大幅浮動）",
           tags: ["環球影城", "親子友善"],
           searchKeyword: "The Park Front Hotel at Universal Studios Japan",
-          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-934375/the-park-front-hotel-at-universal-studios-japan/",
+          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-2803775/the-park-front-hotel-at-universal-studios-japan/",
         },
         {
           id: "osaka-intergate-umeda",
@@ -264,7 +264,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：淡季約 NT$3,500–5,000 / 晚，週末與旺季約 NT$5,000–7,000+（浮動）",
           tags: ["機場直達", "購物美食", "大行李好攤"],
           searchKeyword: "Hotel Intergate Osaka Umeda",
-          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-69537613/hotel-intergate-osaka-umeda/",
+          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-63326122/hotel-intergate-osaka-umeda/",
         },
         {
           id: "osaka-omo7-hoshino",
@@ -287,7 +287,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：淡季約 NT$4,200–6,000 / 晚，週末與旺季約 NT$6,000–8,500+（早餐與湯屋另計）",
           tags: ["機場直達", "親子友善", "環球影城", "大行李好攤"],
           searchKeyword: "OMO7 Osaka by Hoshino Resorts",
-          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-70012217/omo7-osaka-by-hoshino-resorts/",
+          tripUrl: "https://tw.trip.com/hotels/osaka-hotel-detail-84903681/7-da-ban-by-xing-ye-ji-tuan/",
         },
       ],
     },
@@ -349,7 +349,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：平日約 NT$5,700–7,800 / 晚，假日約 NT$7,500–9,500，熱門演唱會可能 NT$9,500–12,000+",
           tags: ["台北大巨蛋"],
           searchKeyword: "eslite hotel Taipei",
-          tripUrl: "https://tw.trip.com/hotels/taipei-hotel-detail-935105/eslite-hotel/",
+          tripUrl: "https://tw.trip.com/hotels/taipei-hotel-detail-1547931/eslite-hotel/",
         },
         {
           id: "tw-taipei-greenworld-zx",
@@ -371,7 +371,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：平日約 NT$2,800–4,000 / 晚，假日約 NT$4,000–5,500，熱門演唱會可能 NT$5,500–7,000+",
           tags: ["台北大巨蛋", "高CP值"],
           searchKeyword: "Green World ZhongXiao Taipei",
-          tripUrl: "https://tw.trip.com/hotels/taipei-hotel-detail-2139209/green-world-zhongxiao/",
+          tripUrl: "https://tw.trip.com/hotels/taipei-hotel-detail-5305466/green-world-zhongxiao/",
         },
         {
           id: "tw-kaohsiung-marriott",
@@ -391,7 +391,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$5,000–9,500 / 晚（演唱會與假日浮動）",
           tags: ["高雄演唱會", "親子渡假"],
           searchKeyword: "Kaohsiung Marriott Hotel",
-          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-69532822/kaohsiung-marriott-hotel/",
+          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-73271952/kaohsiung-marriott-hotel/",
         },
         {
           id: "tw-h2o-kaohsiung",
@@ -411,7 +411,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$4,800–8,800 / 晚（演唱會期浮動）",
           tags: ["高雄演唱會"],
           searchKeyword: "H2O Hotel Kaohsiung",
-          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-2220267/h2o-hotel/",
+          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-8194467/h2o-hotel/",
         },
         {
           id: "tw-kaohsiung-waterwoods",
@@ -433,7 +433,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：平日約 NT$2,500–3,200 / 晚，假日約 NT$3,200–4,500，世運大場可能 NT$4,500–6,500+",
           tags: ["高雄演唱會", "高CP值"],
           searchKeyword: "Water Woods Inn Kaohsiung",
-          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-61942299/water-woods-inn/",
+          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-130864377/water-woods-inn/",
         },
         {
           id: "tw-kaohsiung-r14",
@@ -455,7 +455,7 @@ window.TRIP_NOTE_DATA = {
             "參考價位帶：平日約 NT$2,900–3,600 / 晚，假日約 NT$3,600–5,000，大型演唱會可能 NT$5,000–7,000+",
           tags: ["高雄演唱會", "高CP值", "親子渡假"],
           searchKeyword: "Hotel R14 Kaohsiung",
-          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-2270960/hotel-r14/",
+          tripUrl: "https://tw.trip.com/hotels/kaohsiung-hotel-detail-5209228/hotel-r14/",
         },
         {
           id: "tw-jiaoxi-wellspring",
@@ -475,7 +475,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$6,200–11,500 / 晚（依平假日浮動）",
           tags: ["泡湯首選", "親子渡假"],
           searchKeyword: "Wellspring by Silks Jiaoxi",
-          tripUrl: "https://tw.trip.com/hotels/yilan-hotel-detail-2189680/wellspring-by-silks-jiaoxi/",
+          tripUrl: "https://tw.trip.com/hotels/yilan-hotel-detail-5673745/wellspring-by-silks-jiaoxi/",
         },
         {
           id: "tw-tainan-silks",
@@ -495,7 +495,7 @@ window.TRIP_NOTE_DATA = {
           priceRange: "參考價位帶：約 NT$4,800–8,800 / 晚（依平假日浮動）",
           tags: ["親子渡假"],
           searchKeyword: "Silks Place Tainan",
-          tripUrl: "https://tw.trip.com/hotels/tainan-hotel-detail-687498/silks-place-tainan/",
+          tripUrl: "https://tw.trip.com/hotels/tainan-hotel-detail-927448/silks-place-tainan/",
         },
       ],
     },

@@ -196,6 +196,17 @@ a {
   color: var(--ink-primary);
 }
 
+.site-title-link {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: opacity 180ms ease;
+}
+
+.site-title-link:hover {
+  opacity: 0.8;
+}
+
 .site-subtitle {
   margin: 8px 0 0;
   max-width: 66ch;
